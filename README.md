@@ -34,4 +34,4 @@ Open `index.html` in a browser and log in with the demo account:
 
 ## Authors
 
-**Alesha Sattar** and team - Human-Computer Interaction, University of Central Punjab (2024)
+**Alesha Mannan** and team - Human-Computer Interaction, University of Central Punjab (2024)
