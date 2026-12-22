@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reserve a Spot | SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="selectSpot()">
+<header class="topbar">
+    <div class="wrap topbar-inner">
+        <a href="dashboard.html" class="logo">SmartPark</a>
+        <button class="menu-btn" type="button" onclick="toggleMenu()" aria-label="Open menu">&#9776;</button>
+        <nav id="site-nav" class="site-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="parking.html">Parking Map</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="payment.html">Payments</a>
+            <a href="violations.html">Violations</a>
+            <a href="qr.html">QR Code</a>
+            <a href="security.html">Security</a>
+            <a href="profile.html">Profile</a>
+            <a href="help.html">Help</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </div>
+</header>
+<main class="wrap page">
+    <h1 class="page-title">Reserve a Spot</h1>
+    <form class="card form-card" onsubmit="reserveSpot(event)">
+        <div class="form-error" id="formError" style="display: none"></div>
+        <label for="spot">Spot</label>
+        <select id="spot" name="spot" required>
+            <optgroup label="Building A">
+                <option>A2</option>
+                <option>A3</option>
+                <option>A5</option>
+                <option>A6</option>
+                <option>A9</option>
+                <option>A10</option>
+                <option>A11</option>
+            </optgroup>
+            <optgroup label="Building B">
+                <option>B2</option>
+                <option>B3</option>
+                <option>B6</option>
+                <option>B7</option>
+                <option>B8</option>
+                <option>B10</option>
+                <option>B12</option>
+            </optgroup>
+            <optgroup label="Building C">
+                <option>C3</option>
+                <option>C4</option>
+                <option>C5</option>
+                <option>C7</option>
+                <option>C9</option>
+                <option>C11</option>
+                <option>C12</option>
+            </optgroup>
+        </select>
+        <label for="start">Start time</label>
+        <input type="datetime-local" id="start" onchange="showCost()" name="start" required>
+        <label for="end">End time</label>
+        <input type="datetime-local" id="end" onchange="showCost()" name="end" required>
+        <p class="summary" id="cost">Rate: Rs. 100 per hour</p>
+        <button type="submit" class="btn btn-block">Reserve</button>
+    </form>
+    <p class="actions"><a href="dashboard.html" class="btn btn-ghost">&larr; Back to Dashboard</a></p>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>

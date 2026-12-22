@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reservation History | SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="wrap topbar-inner">
+        <a href="dashboard.html" class="logo">SmartPark</a>
+        <button class="menu-btn" type="button" onclick="toggleMenu()" aria-label="Open menu">&#9776;</button>
+        <nav id="site-nav" class="site-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="parking.html">Parking Map</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="payment.html">Payments</a>
+            <a href="violations.html">Violations</a>
+            <a href="qr.html">QR Code</a>
+            <a href="security.html">Security</a>
+            <a href="profile.html">Profile</a>
+            <a href="help.html">Help</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </div>
+</header>
+<main class="wrap page">
+    <h1 class="page-title">Reservation History</h1>
+    <div class="card filter-bar">
+        <label>Status
+            <select id="statusFilter" onchange="filterHistory()" autocomplete="off">
+                <option>All</option>
+                <option>Active</option>
+                <option>Completed</option>
+                <option>Cancelled</option>
+            </select>
+        </label>
+    </div>
+    <div class="list">
+        <article class="card list-item history-card Active">
+            <div class="list-head"><h2>Spot A1 · Building A</h2><span class="badge badge-active">Active</span></div>
+            <p>From today, 10:00</p>
+            <p>To today, 12:00</p>
+            <p class="muted">Cost Rs. 200 · unpaid</p>
+        </article>
+        <article class="card list-item history-card Completed">
+            <div class="list-head"><h2>Spot C2 · Building C</h2><span class="badge badge-completed">Completed</span></div>
+            <p>From 26 May 2024, 09:00</p>
+            <p>To 26 May 2024, 13:00</p>
+            <p class="muted">Cost Rs. 400 · paid</p>
+        </article>
+        <article class="card list-item history-card Cancelled">
+            <div class="list-head"><h2>Spot B7 · Building B</h2><span class="badge badge-cancelled">Cancelled</span></div>
+            <p>From 22 May 2024, 10:00</p>
+            <p>To 22 May 2024, 12:00</p>
+            <p class="muted">Cost Rs. 200 · not charged</p>
+        </article>
+        <article class="card list-item history-card Completed">
+            <div class="list-head"><h2>Spot A4 · Building A</h2><span class="badge badge-completed">Completed</span></div>
+            <p>From 20 May 2024, 10:00</p>
+            <p>To 20 May 2024, 12:00</p>
+            <p class="muted">Cost Rs. 200 · paid</p>
+        </article>
+    </div>
+    <p class="actions"><a href="dashboard.html" class="btn btn-ghost">&larr; Back to Dashboard</a></p>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Settings | SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="wrap topbar-inner">
+        <a href="dashboard.html" class="logo">SmartPark</a>
+        <button class="menu-btn" type="button" onclick="toggleMenu()" aria-label="Open menu">&#9776;</button>
+        <nav id="site-nav" class="site-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="parking.html">Parking Map</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="payment.html">Payments</a>
+            <a href="violations.html">Violations</a>
+            <a href="qr.html">QR Code</a>
+            <a href="security.html">Security</a>
+            <a href="profile.html">Profile</a>
+            <a href="help.html">Help</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </div>
+</header>
+<main class="wrap page">
+    <h1 class="page-title">Settings</h1>
+    <form class="card form-card" onsubmit="saveSettings(event)">
+        <label for="emailNotif">Email notifications</label>
+        <select id="emailNotif" name="emailNotif">
+            <option value="on">On</option>
+            <option value="off">Off</option>
+        </select>
+        <p class="muted small">Receive emails for security alerts and updates.</p>
+        <label for="pwStrength">Required password strength</label>
+        <select id="pwStrength" name="pwStrength">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+        </select>
+        <p class="muted small">Higher strength gives better security.</p>
+        <button type="submit" class="btn btn-block">Save settings</button>
+    </form>
+    <p class="actions"><a href="dashboard.html" class="btn btn-ghost">&larr; Back to Dashboard</a></p>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>

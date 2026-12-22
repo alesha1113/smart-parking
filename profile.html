@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Profile | SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="wrap topbar-inner">
+        <a href="dashboard.html" class="logo">SmartPark</a>
+        <button class="menu-btn" type="button" onclick="toggleMenu()" aria-label="Open menu">&#9776;</button>
+        <nav id="site-nav" class="site-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="parking.html">Parking Map</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="payment.html">Payments</a>
+            <a href="violations.html">Violations</a>
+            <a href="qr.html">QR Code</a>
+            <a href="security.html">Security</a>
+            <a href="profile.html" class="active" aria-current="page">Profile</a>
+            <a href="help.html">Help</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </div>
+</header>
+<main class="wrap page">
+    <h1 class="page-title">My Profile</h1>
+    <div class="card profile">
+        <div class="avatar" aria-hidden="true">D</div>
+        <dl class="details">
+            <dt>Full name</dt><dd id="showName">Demo Driver</dd>
+            <dt>Email</dt><dd id="showEmail">demo@smartpark.pk</dd>
+            <dt>Phone</dt><dd id="showPhone">03001234567</dd>
+            <dt>License plate</dt><dd id="showPlate">LEA-1234</dd>
+        </dl>
+        <button type="button" class="btn" id="editButton" onclick="toggleEditForm()">Edit profile</button>
+        <form id="profileForm" class="form-card" style="display: none" onsubmit="saveProfile(event)">
+            <label for="pName">Full name</label><input type="text" id="pName" name="fullName" value="Demo Driver" required>
+            <label for="pEmail">Email</label><input type="email" id="pEmail" name="email" value="demo@smartpark.pk" required>
+            <label for="pPhone">Phone</label><input type="tel" id="pPhone" name="phone" value="03001234567" required>
+            <label for="pPlate">License plate</label><input type="text" id="pPlate" name="plate" value="LEA-1234" required>
+            <button type="submit" class="btn btn-block">Save changes</button>
+        </form>
+    </div>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>

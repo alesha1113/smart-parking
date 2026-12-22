@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="wrap topbar-inner">
+        <a href="dashboard.html" class="logo">SmartPark</a>
+        <button class="menu-btn" type="button" onclick="toggleMenu()" aria-label="Open menu">&#9776;</button>
+        <nav id="site-nav" class="site-nav">
+            <a href="dashboard.html" class="active" aria-current="page">Dashboard</a>
+            <a href="parking.html">Parking Map</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="payment.html">Payments</a>
+            <a href="violations.html">Violations</a>
+            <a href="qr.html">QR Code</a>
+            <a href="security.html">Security</a>
+            <a href="profile.html">Profile</a>
+            <a href="help.html">Help</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </div>
+</header>
+<main class="wrap page">
+    <h1 class="page-title">Dashboard</h1>
+    <p class="lead">Welcome back, <strong>Demo Driver</strong>.</p>
+    <section class="stats">
+        <a class="stat" href="reservations.html"><span class="stat-num">1</span><span>Active reservations</span></a>
+        <a class="stat" href="violations.html"><span class="stat-num">3</span><span>Parking violations</span></a>
+        <a class="stat" href="payment.html"><span class="stat-num">Rs. 5,200</span><span>Payment due</span></a>
+        <a class="stat" href="parking.html"><span class="stat-num">21</span><span>Free spots now</span></a>
+    </section>
+
+    <h2>Parking</h2>
+    <div class="tile-grid">
+        <a class="tile" href="parking.html"><span class="tile-icon">&#128506;</span>Parking map</a>
+        <a class="tile" href="reserve.html"><span class="tile-icon">&#128197;</span>Reserve a spot</a>
+        <a class="tile" href="reservations.html"><span class="tile-icon">&#128203;</span>My reservations</a>
+        <a class="tile" href="payment.html"><span class="tile-icon">&#128179;</span>Payments</a>
+        <a class="tile" href="violations.html"><span class="tile-icon">&#9888;</span>Violations</a>
+        <a class="tile" href="qr.html"><span class="tile-icon">&#9641;</span>Entry / exit QR</a>
+        <a class="tile" href="profile.html"><span class="tile-icon">&#128100;</span>Profile</a>
+        <a class="tile" href="help.html"><span class="tile-icon">&#10067;</span>Help &amp; FAQ</a>
+    </div>
+
+    <h2>Security</h2>
+    <div class="tile-grid">
+        <a class="tile" href="security.html"><span class="tile-icon">&#128737;</span>Security dashboard</a>
+        <a class="tile" href="alerts.html"><span class="tile-icon">&#128680;</span>Alerts</a>
+        <a class="tile" href="cameras.html"><span class="tile-icon">&#127909;</span>Cameras</a>
+        <a class="tile" href="access.html"><span class="tile-icon">&#128273;</span>Access control</a>
+        <a class="tile" href="logs.html"><span class="tile-icon">&#128220;</span>Security logs</a>
+        <a class="tile" href="settings.html"><span class="tile-icon">&#9881;</span>Settings</a>
+    </div>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>

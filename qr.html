@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Entry &amp; Exit QR Codes | SmartPark</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="wrap topbar-inner">
+        <a href="dashboard.html" class="logo">SmartPark</a>
+        <button class="menu-btn" type="button" onclick="toggleMenu()" aria-label="Open menu">&#9776;</button>
+        <nav id="site-nav" class="site-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="parking.html">Parking Map</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="payment.html">Payments</a>
+            <a href="violations.html">Violations</a>
+            <a href="qr.html" class="active" aria-current="page">QR Code</a>
+            <a href="security.html">Security</a>
+            <a href="profile.html">Profile</a>
+            <a href="help.html">Help</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </div>
+</header>
+<main class="wrap page">
+    <h1 class="page-title">Entry &amp; Exit QR Codes</h1>
+    <div class="card">
+        <p>Show this code at the gate scanner to enter or leave the parking area. Each code is valid for 15 minutes.</p>
+        <p class="actions">
+            <button type="button" class="btn" onclick="generateEntryCode()">Generate entry code</button>
+            <button type="button" class="btn" onclick="generateExitCode()">Generate exit code</button>
+        </p>
+        <div class="qr-grid">
+            <div class="qr-box"><h2>Entry code</h2><div id="entryCode"><p class="muted">Not generated yet</p></div></div>
+            <div class="qr-box"><h2>Exit code</h2><div id="exitCode"><p class="muted">Not generated yet</p></div></div>
+        </div>
+    </div>
+    <p class="actions"><a href="dashboard.html" class="btn btn-ghost">&larr; Back to Dashboard</a></p>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>
